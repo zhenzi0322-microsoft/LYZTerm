@@ -46,12 +46,12 @@ jobs:
           CODEUP_TOKEN: ${{ secrets.CODEUP_TOKEN }}
         # 注意仓库地址保持统一
         run: |
-          git clone "https://oauth2:${env:CODEUP_TOKEN}@codeup.aliyun.com/zheniz0322/Rust/tauri/LYZTerm.git" demo
+          git clone "https://oauth2:${env:CODEUP_TOKEN}@codeup.aliyun.com/zheniz0322/Rust/tauri/LYZProxy.git" demo
         shell: pwsh
       # Tauri v2 在 Linux 上编译 WebView 界面需要 webkit2gtk 4.1；
       # 托盘图标（build_tray）需要 appindicator；打 AppImage 需要 patchelf。
       # 包清单来自官方 v2 文档 v2.tauri.app/start/prerequisites。
-      #
+
       # 历史误读：X11 桌面上“AppImage 打不开中文输入法”曾经被归因到这里的依赖缺失，
       # 其实依赖已齐。真正原因在运行时：wry 在 set_webview_settings() 里无条件调
       # WebKitInputMethodContext::set_enable_preedit(false)（tauri#5986 遗留规避），
