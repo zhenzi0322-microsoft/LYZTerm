@@ -1,14 +1,27 @@
-# LYZTerm
 
-一款清爽易用的 **SSH 终端桌面应用**，为经常远程管理服务器的你准备。
-多标签、分屏、会话收藏、文件传输、端口转发，一个窗口全搞定。
 
-![平台](https://img.shields.io/badge/platform-Windows-lightgrey)
-![版本](https://img.shields.io/badge/version-v0.2.1-blue)
+<p align="center">
+  <a href="https://reims.dev/en">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./.github/readme/lyzterm-banner.svg" />
+      <img src="./.github/readme/lyzterm-banner.svg" width="440" alt="Reims-Go" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <strong>一款清爽易用的 SSH 终端桌面应用，为经常远程管理服务器的你准备。多标签、分屏、会话收藏、文件传输、端口转发，一个窗口全搞定。</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/zhenzi0322-microsoft/LYZTerm/releases/latest"><img src="https://img.shields.io/github/v/release/zhenzi0322-microsoft/LYZTerm?style=flat-square&label=release&color=3b8cff&labelColor=1f2433" alt="Latest release" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/MIT License-3b8cff?style=flat-square&labelColor=1f2433" alt="License" /></a>
+</p>
+
 
 ## 下载安装
 
-前往 [Releases](../../releases) 页面，下载 `LYZTerm_x.x.x_x64-setup.exe`，双击安装即可。
+前往 [Releases](https://github.com/zhenzi0322-microsoft/LYZTerm/releases/latest) 页面，下载 `LYZTerm_x.x.x_x64-setup.exe`，双击安装即可。
 
 - 支持 Windows 10 / 11（64 位）
 - 安装后可从系统托盘常驻，随时唤出
@@ -64,6 +77,3 @@
   「设置 → 应用 → 可选功能」中确认已安装「OpenSSH 客户端」
 - **忘记密码？** 密码加密保存在本机，不上传任何服务器；重装并清理数据后需重新配置会话
 
-## 许可证
-
-[MIT](LICENSE)
