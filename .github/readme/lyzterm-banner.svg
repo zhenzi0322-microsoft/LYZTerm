@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img" aria-label="LYZTerm">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.52" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="0.55" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1224"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0b1020" flood-opacity="0.35"/>
+    </filter>
+    <filter id="iconShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="screenClip">
+      <rect x="214" y="360" width="596" height="326" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- 左侧图标 -->
+  <g transform="scale(0.17578125)">
+    <g filter="url(#iconShadow)">
+      <rect x="80" y="80" width="864" height="864" rx="200" fill="url(#bg)"/>
+      <rect x="80" y="80" width="864" height="864" rx="200" fill="url(#gloss)"/>
+    </g>
+
+    <!-- 终端窗口 -->
+    <g filter="url(#shadow)">
+      <rect x="190" y="250" width="644" height="470" rx="44" fill="#f8fafc"/>
+    </g>
+    <rect x="192" y="252" width="640" height="466" rx="42" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="4"/>
+    <circle cx="252" cy="306" r="17" fill="#ff5f57"/>
+    <circle cx="304" cy="306" r="17" fill="#febc2e"/>
+    <circle cx="356" cy="306" r="17" fill="#28c840"/>
+
+    <!-- 终端内容 -->
+    <g clip-path="url(#screenClip)">
+      <rect x="214" y="360" width="596" height="326" fill="url(#screen)"/>
+      <g stroke="#475569" stroke-opacity="0.28" stroke-width="2">
+        <path d="M214 410H810 M214 460H810 M214 510H810 M214 560H810 M214 610H810 M214 660H810"/>
+        <path d="M264 360V686 M314 360V686 M364 360V686 M414 360V686 M464 360V686 M514 360V686 M564 360V686 M614 360V686 M664 360V686 M714 360V686 M764 360V686"/>
+      </g>
+
+      <path d="M246 404l24 18-24 18" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="294" y="410" width="152" height="14" rx="7" fill="#e2e8f0"/>
+      <rect x="458" y="410" width="86" height="14" rx="7" fill="#38bdf8"/>
+      <rect x="556" y="410" width="54" height="14" rx="7" fill="#a78bfa"/>
+
+      <rect x="294" y="468" width="112" height="12" rx="6" fill="#64748b"/>
+      <rect x="418" y="468" width="172" height="12" rx="6" fill="#22d3ee"/>
+      <rect x="294" y="508" width="204" height="12" rx="6" fill="#f472b6"/>
+      <rect x="294" y="548" width="134" height="12" rx="6" fill="#94a3b8"/>
+
+      <path d="M246 586l24 18-24 18" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="294" y="594" width="18" height="26" rx="4" fill="#34d399">
+        <animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="246" y="644" width="72" height="12" rx="6" fill="#1e293b"/>
+      <rect x="330" y="644" width="46" height="12" rx="6" fill="#1e293b"/>
+    </g>
+
+    <!-- 终端徽标 -->
+    <g filter="url(#shadow)">
+      <circle cx="800" cy="716" r="122" fill="#0f172a"/>
+    </g>
+    <circle cx="800" cy="716" r="122" fill="none" stroke="#22d3ee" stroke-width="16"/>
+    <path d="M766 672l44 44-44 44" fill="none" stroke="#67e8f9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M828 760h34" stroke="#67e8f9" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <!-- 右侧字标 -->
+  <g transform="translate(206 0)">
+    <text x="0" y="98" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="74" font-weight="800" letter-spacing="-2" fill="#0f172a">LYZ<tspan fill="url(#word)">Term</tspan></text>
+    <text x="3" y="136" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" font-weight="500" letter-spacing="1.5" fill="#64748b">轻量 · 极速 · 现代终端</text>
+  </g>
+
+  <!-- 终端小徽章 -->
+  <rect x="596" y="58" width="96" height="64" rx="18" fill="#0f172a"/>
+  <text x="644" y="101" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', monospace" font-size="30" font-weight="700" fill="#67e8f9">&gt;_</text>
+</svg>
