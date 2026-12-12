@@ -46,7 +46,7 @@ jobs:
           CODEUP_TOKEN: ${{ secrets.CODEUP_TOKEN }}
         # 注意仓库地址保持统一
         run: |
-          git clone "https://oauth2:${env:CODEUP_TOKEN}@codeup.aliyun.com/zheniz0322/Rust/tauri/LYZProxy.git" demo
+          git clone "https://oauth2:${env:CODEUP_TOKEN}@codeup.aliyun.com/zheniz0322/Rust/tauri/LYZTerm.git" demo
         shell: pwsh
       # Tauri v2 在 Linux 上编译 WebView 界面需要 webkit2gtk 4.1；
       # 托盘图标（build_tray）需要 appindicator；打 AppImage 需要 patchelf。
